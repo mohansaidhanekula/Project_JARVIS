@@ -1,0 +1,34 @@
+﻿python : Traceback 
+(most recent call 
+last):
+At line:1 char:30
++ .\venv\Scripts\Activa
+te.ps1; python main.py 
+2>&1 | Out-File 
+-FilePath ...
++                      
+        
+~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo     
+         : NotSpecifi  
+  ed: (Traceback (mo   
+ st recent call las    
+t)::String) [], Re    
+moteException
+    + FullyQualifiedEr 
+   rorId : NativeComm  
+  andError
+ 
+  File "C:\Users\mohan\
+Downloads\Project_JARVI
+S-main\gui\app.py", 
+line 70, in paintEvent
+    
+pen.setAlpha(int(200 - 
+i * 40 + 
+math.sin(self.phase * 
+0.5) * 50))
+    ^^^^^^^^^^^^
+AttributeError: 'QPen' 
+object has no 
+attribute 'setAlpha'
